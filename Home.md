@@ -21,7 +21,7 @@ Welcome to the newyorktimes wiki!
  ## 2. Article Detail
     
       If you wish to see more information you can click an article and it will navigate to the detail screen.
-      If you want to save the article to future references , go ahead and click on the bookmark icon. Your article will be saved.
+      If you want to save the article for future references, go ahead and click on the bookmark icon. Your article will be saved.
 
       
 ![Screen_article_detail](https://user-images.githubusercontent.com/93699590/156376686-5ba01f0a-4bb4-44bf-b5e2-7bd5a6341358.jpg)
@@ -44,8 +44,8 @@ Welcome to the newyorktimes wiki!
 
  ## 4. Menu - Sections
 
-      This screen articles filtered based on the category selection from the bottom horizontal sliding view.
-      You can select the preferred category and it will update the articles.
+      This screen shows articles that are filtered based on the category selection from the bottom horizontal sliding view.
+      You can select the preferred category and it will update the list of articles.
        
      You can select an article to see more information on the news.
                 
